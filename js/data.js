@@ -319,9 +319,10 @@ window.THEMES = [
 window.SITE_BASE = "https://goodnews.kg/dd/advent/";
 window.dayUrl = d => window.SITE_BASE + d;
 
-// Ролик-пояснение дня на YouTube: день → ID видео (из ссылки youtube.com/shorts/ID).
-// У дня без ID плеера на странице нет.
+// Ролик-пояснение дня на YouTube: день → { id из ссылки youtube.com/shorts/ID, sec — длина }.
+// Обложка — img/video/dNN.jpg (кадр ролика). На странице только ссылка-карточка, без плеера.
+// У дня без записи карточки нет.
 window.VIDEOS = {
-  1: "k5-EN2Q0p-k",
-  2: "btnSRvB3yiM"
+  1: { id: "k5-EN2Q0p-k", sec: 47 },
+  2: { id: "btnSRvB3yiM", sec: 49 }
 };

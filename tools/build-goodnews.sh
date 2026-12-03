@@ -11,6 +11,7 @@ cp css/site.css "$DEST/css/"
 cp vendor/qrcode.js "$DEST/vendor/"
 cp js/data.js js/stickers.js js/coffee.js "$DEST/js/"
 cp js/coffee/d*.js "$DEST/js/coffee/"
+mkdir -p "$DEST/img/video" && cp img/video/d*.jpg "$DEST/img/video/"  # обложки ссылок на ролики
 for d in {1..24}; do cp day.html "$DEST/$d.html"; done
 cp advent.html "$DEST/index.html"
 echo "готово → $DEST ($(find "$DEST" -type f | wc -l | tr -d ' ') файлов)"
