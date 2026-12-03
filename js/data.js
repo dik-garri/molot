@@ -318,3 +318,10 @@ window.THEMES = [
 // QR ведёт на goodnews.kg/dd/advent/N — туда страницы дня выкладывает tools/build-goodnews.sh
 window.SITE_BASE = "https://goodnews.kg/dd/advent/";
 window.dayUrl = d => window.SITE_BASE + d;
+
+// Ролик-пояснение дня на YouTube: день → ID видео (из ссылки youtube.com/shorts/ID).
+// У дня без ID плеера на странице нет.
+window.VIDEOS = {
+  1: "k5-EN2Q0p-k",
+  2: "btnSRvB3yiM"
+};
