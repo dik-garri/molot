@@ -324,5 +324,10 @@ window.dayUrl = d => window.SITE_BASE + d;
 // У дня без записи карточки нет.
 window.VIDEOS = {
   1: { id: "k5-EN2Q0p-k", sec: 47 },
-  2: { id: "btnSRvB3yiM", sec: 49 }
+  2: { id: "btnSRvB3yiM", sec: 49 },
+  3: { id: "yhdPMXtnd4g", sec: 40 },
+  4: { id: "vQJLU-wUWpU", sec: 40 },
+  5: { id: "8jk02YpsC9Y", sec: 53 },
+  6: { id: "Z2fHiOs0AqQ", sec: 50 },
+  7: { id: "2ak1TOYWYFA", sec: 46 }
 };
