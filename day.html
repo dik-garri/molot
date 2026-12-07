@@ -6,7 +6,7 @@
 <title>День адвента — Вкусите и увидите</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Marck+Script&family=Lora:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=28">
+<link rel="stylesheet" href="css/site.css?v=30">
 <style>
   body { background: var(--foam); }
   main { max-width: 560px; margin: 0 auto; padding: 22px 20px 40px; }
@@ -45,8 +45,8 @@
 </head>
 <body>
 <main id="day"></main>
-<script src="vendor/qrcode.js?v=28"></script><script src="js/data.js?v=28"></script><script src="js/stickers.js?v=28"></script><script src="js/coffee.js?v=28"></script>
-<script>for (let d = 1; d <= 24; d++) document.write(`<script src="js/coffee/d${String(d).padStart(2, "0")}.js?v=28"><\/script>`);</script>
+<script src="vendor/qrcode.js?v=30"></script><script src="js/data.js?v=30"></script><script src="js/stickers.js?v=30"></script><script src="js/coffee.js?v=30"></script>
+<script>for (let d = 1; d <= 24; d++) document.write(`<script src="js/coffee/d${String(d).padStart(2, "0")}.js?v=30"><\/script>`);</script>
 <script>
 // Страница дня, на которую ведёт QR: места Писания и благодарность пунктами.
 (function () {
@@ -67,7 +67,7 @@
     ${t.verses.map(v => `<blockquote class="verse">${esc(v.text)}<cite>${esc(v.ref)}</cite></blockquote>`).join("")}
     <div class="pray"><b>Благодарность</b><ul>${t.thanks.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>
     ${video ? `<a class="watch" href="https://www.youtube.com/shorts/${encodeURIComponent(video.id)}" target="_blank" rel="noopener">
-      <span class="thumb"><img src="img/video/d${String(d).padStart(2, "0")}.jpg?v=28" alt="" width="84" height="149" loading="lazy"><i class="play"></i></span>
+      <span class="thumb"><img src="img/video/d${String(d).padStart(2, "0")}.jpg?v=30" alt="" width="84" height="149" loading="lazy"><i class="play"></i></span>
       <span class="txt"><b>Пояснение за минуту</b><strong>${esc(t.topic)}</strong><em>Смотреть на YouTube · ${video.sec} с →</em></span></a>` : ""}
     <nav class="pn">${prev ? `<a href="${href(d - 1)}">← ${esc(prev.topic)}</a>` : "<span></span>"}${next ? `<a href="${href(d + 1)}">${esc(next.topic)} →</a>` : "<span>С Рождеством!</span>"}</nav>
     <div class="note">Библия, Синодальный перевод.</div>`;

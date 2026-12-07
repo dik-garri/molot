@@ -329,5 +329,22 @@ window.VIDEOS = {
   4: { id: "vQJLU-wUWpU", sec: 40 },
   5: { id: "8jk02YpsC9Y", sec: 53 },
   6: { id: "Z2fHiOs0AqQ", sec: 50 },
-  7: { id: "2ak1TOYWYFA", sec: 46 }
+  7: { id: "2ak1TOYWYFA", sec: 46 },
+  8: { id: "Z7JZLmubCmM", sec: 54 },
+  9: { id: "gHKsF3bwjpU", sec: 44 },
+  10: { id: "dsuzGlOVSHE", sec: 46 },
+  11: { id: "oZjGFb2JUUI", sec: 54 },
+  12: { id: "xiNFQNibpHc", sec: 50 },
+  13: { id: "K4-BWGAKZFs", sec: 42 },
+  14: { id: "Y1slUDlo5jE", sec: 51 },
+  15: { id: "LQlfNJzBpXc", sec: 48 },
+  16: { id: "FE_Wj1MAO5Y", sec: 51 },
+  17: { id: "b_xNP1G5VYQ", sec: 44 },
+  18: { id: "RX0vZ50VhtE", sec: 51 },
+  19: { id: "pmWAVdRsFlA", sec: 50 },
+  20: { id: "1o5ge2RDaz8", sec: 42 },
+  21: { id: "PGnIoMRPMa4", sec: 46 },
+  22: { id: "yHAvxv5f40k", sec: 45 },
+  23: { id: "Ymflo52KZqI", sec: 47 },
+  24: { id: "_--tEVzu16c", sec: 44 }
 };
